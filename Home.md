@@ -1,4 +1,4 @@
-Welcome to the Gruh-Pravesh wiki!
+Welcome to the Griha-Pravesh wiki!
 
 ![](https://github.com/mehtaruchi02/Gruh-Pravesh/blob/master/Phone%20Screenshot%202.jpg)
 
